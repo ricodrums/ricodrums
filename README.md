@@ -107,6 +107,10 @@ Jhonatan David Rico Echeverri is a Full-Stack Software Engineer based in Armenia
 
 ---
 
+## Publications
+
+- **[Comparative analysis of artificial intelligence tools for the development of medical imaging diagnostic platforms for respiratory diseases](https://doi.org/10.61799/2216-0388.1819)** — *Mundo FESC*, Vol. 15, No. 31 (2025), pp. 27-48.
+
 ## Education & Certifications
 
 - **Software Engineer** — Corporación Universitaria Iberoamericana *(March 2026)*

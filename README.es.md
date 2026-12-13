@@ -107,6 +107,10 @@ Jhonatan David Rico Echeverri es un Ingeniero de Software Full-Stack radicado en
 
 ---
 
+## Publicaciones
+
+- **[Análisis comparativo de herramientas de inteligencia artificial para el desarrollo de plataformas de diagnóstico por imágenes médicas de enfermedades respiratorias](https://doi.org/10.61799/2216-0388.1819)** — *Mundo FESC*, Vol. 15, Núm. 31 (2025), pp. 27-48.
+
 ## Educación y Certificaciones
 
 - **Ingeniería de Software** — Corporación Universitaria Iberoamericana *(Marzo 2026)*
